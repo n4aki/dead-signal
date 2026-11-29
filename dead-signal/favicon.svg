@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>DEAD SIGNAL — infected target</title>
+  <defs>
+    <linearGradient id="plate" x2="0.8" y2="1"><stop stop-color="#20312b"/><stop offset="1" stop-color="#060c0b"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9ed91"/><stop offset=".45" stop-color="#95b76d"/><stop offset="1" stop-color="#3c6851"/></linearGradient>
+    <linearGradient id="jaw" x2="0" y2="1"><stop stop-color="#73945b"/><stop offset="1" stop-color="#283e32"/></linearGradient>
+  </defs>
+  <!-- Armoured field badge, with a readable silhouette at tab size. -->
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#070d0b"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" fill="url(#plate)" stroke="#546849" stroke-width="1.5"/>
+  <path d="M11 23V14q0-3 3-3h9m18 0h9q3 0 3 3v9M11 41v9q0 3 3 3h9m18 0h9q3 0 3-3v-9" fill="none" stroke="#d8f36a" stroke-width="3"/>
+  <path d="M21 18 28 13 40 14 47 21 47 37 43 46 38 52 27 51 19 44 16 31 17 23Z" fill="#060d0a" stroke="#060d0a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M21 18 28 13 40 14 47 21 46 35 42 43 39 49 27 48 20 41 17 30 18 23Z" fill="url(#skin)"/>
+  <path d="m34 14-5 9 5 5-3 7 8 4 6-6 2-12-7-7Z" fill="#648954"/>
+  <path d="m29 14-3 7 6 4-5 7" fill="none" stroke="#243b2b" stroke-width="2" stroke-linecap="square"/>
+  <path d="m18 25 10 2 2 7-9 2-3-5Zm18 2 10-3-1 9-10 2-2-5Z" fill="#101e17"/>
+  <path d="m21 29 6 1-1 3-5-1Zm16 0 7-2-1 5-6 1Z" fill="#e3ff75"/>
+  <path d="m38 29 4-1-1 3-3 1Z" fill="#fbffd9"/>
+  <path d="m31 32-3 7 7-1Z" fill="#243a29"/>
+  <path d="m19 36 6 3 2 5 11-2 6-5-2 9-5 6-11-2-6-7Z" fill="url(#jaw)"/>
+  <path d="m25 40 13-2 4 3-4 6-11-1-4-3Z" fill="#0c1711"/>
+  <path d="m27 40 3-.4v4l-3-.2Zm5-.6 3-.4-.5 4-2.5.4Zm5-.4 2 1-1 3-2 .5Z" fill="#e3dfb2"/>
+  <path d="m19 34 3 2-2 6-2-4Zm23 3 3-3-1 9-3 3Z" fill="#803c32"/>
+  <path d="m21 20 5-3m11 1 5 3" stroke="#e7f7b8" stroke-width="1.5" opacity=".7"/>
+  <path d="M7 32h7m36 0h7M32 7v4m0 43v3" stroke="#d8f36a" stroke-width="2"/>
+  <circle cx="53" cy="11" r="3" fill="#f07650" stroke="#101a12" stroke-width="1.5"/>
+</svg>
