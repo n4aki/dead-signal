@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 fs.mkdirSync('dist', { recursive: true });
-fs.copyFileSync('favicon.svg','dist/favicon.svg');
+for(const f of ['favicon.svg','favicon.ico','favicon-32.png','apple-touch-icon.png'])fs.copyFileSync(f,'dist/'+f);
 for (const f of ['index.html', 'style.css', 'game.js', 'engine.js', 'stage-data.js', 'stages.js', 'primitives.js', 'enemy-data.js', 'enemy-models.js', 'combat-math.js', 'bestiary.js', 'boss-ai.js', 'combat-input.js', 'combat-fx.js']) fs.copyFileSync(f, 'dist/' + f);
 fs.copyFileSync('spawn-data.js','dist/spawn-data.js');
 fs.copyFileSync('enemy-voices.js','dist/enemy-voices.js');
